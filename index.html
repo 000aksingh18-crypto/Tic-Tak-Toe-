@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Tic Tac Toe</title>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main id="app" role="application" aria-label="Tic Tac Toe">
+    <section class="board-wrap">
+      <div id="board" class="board" aria-live="polite"></div>
+    </section>
+
+    <div class="controls">
+      <div id="status" class="status">X's turn</div>
+      <div class="buttons">
+        <button id="restart" class="btn">Restart</button>
+        <button id="mode" class="btn">Play vs CPU</button>
+        <button id="palette" class="btn secondary" title="Change color palette">Palette</button>
+      </div>
+    </div>
+
+    <footer class="legend">Tap a cell to place. First to get 3 in a row wins.</footer>
+  </main>
+</body>
+</html>
